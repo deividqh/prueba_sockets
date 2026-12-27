@@ -1,0 +1,32 @@
+# ■ Librería de formularios con su propio repositorio Git
+/ui_tk/
+
+# ■ Entornos virtuales y configuración local
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# ■ Python y pruebas
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ■ Editores, temporales y copias de seguridad
+.vscode/
+.idea/
+tmp/
+*.log
+*.bak
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,4 @@
+# ■ Dependencias que ui_tk carga al importar Nivel_2
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.9
